@@ -1,0 +1,43 @@
+{
+  "compilerVersion": "0.8.24+commit.e11b9ed9.Emscripten.clang",
+  "evmVersion": "shanghai",
+  "warningsCount": 0,
+  "errorsCount": 0,
+  "contracts": {
+    "AgentMilestoneEscrow": {
+      "sourceName": "AgentMilestoneEscrow.sol",
+      "bytecodeSizeBytes": 8030,
+      "deployedBytecodeSizeBytes": 7721,
+      "abiEntryCount": 43,
+      "bytecodeSha256": "b45e3e6cfa9b1dc1c54b4b7aa0b6d2faab5aad6da085f4fd720d1437d6d765a1"
+    },
+    "AgentPolicyVault": {
+      "sourceName": "AgentPolicyVault.sol",
+      "bytecodeSizeBytes": 6875,
+      "deployedBytecodeSizeBytes": 6556,
+      "abiEntryCount": 40,
+      "bytecodeSha256": "d33d0aae057418d12de810a1390dc1892952613204cd26b868df90cbcc2c91f4"
+    },
+    "AgentRegistryERC8004": {
+      "sourceName": "AgentRegistryERC8004.sol",
+      "bytecodeSizeBytes": 6592,
+      "deployedBytecodeSizeBytes": 6297,
+      "abiEntryCount": 50,
+      "bytecodeSha256": "ae7b68483694cff6ff322aa0926161e22bdab4ea702e4983c6ed27dd22ff314c"
+    },
+    "SafeERC20Minimal": {
+      "sourceName": "interfaces/IERC20Minimal.sol",
+      "bytecodeSizeBytes": 135,
+      "deployedBytecodeSizeBytes": 85,
+      "abiEntryCount": 2,
+      "bytecodeSha256": "bf9431025f743ae6213923a03bdc7d5914d442eae9202644798766d7c77fd12f"
+    },
+    "MockUSDm": {
+      "sourceName": "mocks/MockUSDm.sol",
+      "bytecodeSizeBytes": 1596,
+      "deployedBytecodeSizeBytes": 1567,
+      "abiEntryCount": 15,
+      "bytecodeSha256": "d2ae4e9d2efe89983aac2b33bebd5a01a7e338f338112af15c14802909e2536e"
+    }
+  }
+}

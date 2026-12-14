@@ -1,0 +1,45 @@
+{
+  "name": "@webinstudio/celo-agent-rail",
+  "version": "0.1.0",
+  "description": "Celo AI Agent Payment, ERC-8004 / Self Protocol Identity & x402 USDm Spend-Policy Infrastructure built by WebinStudio",
+  "author": "Juhan Lee <WebinStudio / 웹인스튜디오>",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/sdk/index.js",
+  "types": "./dist/sdk/index.d.ts",
+  "bin": {
+    "celo-agent-rail": "./dist/sdk/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/sdk/index.d.ts",
+      "import": "./dist/sdk/index.js"
+    }
+  },
+  "scripts": {
+    "compile": "tsx scripts/compile.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run compile && tsc -p tsconfig.json",
+    "test": "vitest run --maxWorkers=2",
+    "cli": "tsx sdk/cli.ts",
+    "deploy:sepolia": "tsx scripts/deploy-celo.ts --network sepolia",
+    "deploy:mainnet": "tsx scripts/deploy-celo.ts --network mainnet"
+  },
+  "dependencies": {
+    "@ethereumjs/common": "^10.1.3",
+    "@ethereumjs/evm": "^10.1.3",
+    "@ethereumjs/statemanager": "^10.1.3",
+    "@ethereumjs/util": "^10.1.3",
+    "ethers": "^6.13.4",
+    "solc": "0.8.24"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
